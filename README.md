@@ -34,6 +34,7 @@ Tài liệu tự học, ghi chú và thực hành cho khóa học **Certified Et
 - ✅ Tài liệu Tiếng Việt từng module  
 - ✅ Công cụ và lệnh thường dùng  
 - ✅ Tài liệu lab
+- [Dark-Moon](https://github.com/ASCIT31/Dark-Moon): nền tảng pentest tự động bằng AI, mã nguồn mở (GPL-3.0), tự host, để luyện tập hợp pháp trên các lab như OWASP Juice Shop, DVWA, kubernetes-goat và Hack The Box; hỗ trợ web, API, Active Directory và Kubernetes.
 - ✅ Tài nguyên tham khảo
 
 ---
